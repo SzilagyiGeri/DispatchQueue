@@ -1,0 +1,28 @@
+<header class="topbar">
+  <a class="brand" href="/" [attr.aria-label]="'app.homeLabel' | translate">
+    <span class="brand-mark" aria-hidden="true">{{ 'app.shortName' | translate }}</span>
+    <span>{{ 'app.title' | translate }}</span>
+  </a>
+  <div class="topbar-actions">
+    <label class="language-select">
+      <span class="visually-hidden">{{ 'language.label' | translate }}</span>
+      <select [value]="language" (change)="onLanguageChange($event)">
+        <option value="en">{{ 'language.english' | translate }}</option>
+        <option value="hu">{{ 'language.hungarian' | translate }}</option>
+      </select>
+    </label>
+    <button
+      class="button button-quiet"
+      type="button"
+      (click)="refresh.emit()"
+      [disabled]="loading"
+    >
+      @if (loading) {
+        <span class="spinner" aria-hidden="true"></span>
+        {{ 'queue.refreshing' | translate }}
+      } @else {
+        {{ 'queue.refresh' | translate }}
+      }
+    </button>
+  </div>
+</header>

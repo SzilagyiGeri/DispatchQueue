@@ -1,0 +1,20 @@
+<section class="identity-panel" aria-labelledby="identity-title">
+  <div>
+    <p class="eyebrow">{{ 'dispatcher.eyebrow' | translate }}</p>
+    <h2 id="identity-title">{{ 'dispatcher.heading' | translate }}</h2>
+  </div>
+  <label class="dispatcher-select">
+    <span class="visually-hidden">{{ 'dispatcher.selectLabel' | translate }}</span>
+    <select
+      [value]="selectedDispatcherId"
+      (change)="onDispatcherChange($event)"
+      [disabled]="disabled"
+    >
+      @for (dispatcher of dispatchers; track dispatcher.id) {
+        <option [value]="dispatcher.id">
+          {{ dispatcher.name }} ({{ dispatcher.id }})
+        </option>
+      }
+    </select>
+  </label>
+</section>

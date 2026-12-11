@@ -1,0 +1,66 @@
+{
+  "app": {
+    "title": "Diszpécser sor",
+    "shortName": "DS",
+    "homeLabel": "Diszpécser sor kezdőlap",
+    "eyebrow": "ÜZEMELTETÉS",
+    "heading": "Diszpécser sor",
+    "description": "Foglalj le munkákat a közös sorból, és kövesd a hozzád rendelt feladatokat.",
+    "footer": "A bemutató diszpécserválasztás csak ebben a lapon érvényes."
+  },
+  "language": {
+    "label": "Nyelv kiválasztása",
+    "english": "Angol",
+    "hungarian": "Magyar"
+  },
+  "queue": {
+    "refresh": "Sor frissítése",
+    "refreshing": "Frissítés",
+    "unavailable": "A munkák betöltése nem sikerült."
+  },
+  "dispatcher": {
+    "eyebrow": "BEMUTATÓ AZONOSÍTÓ",
+    "heading": "Aktuális diszpécser",
+    "selectLabel": "Aktuális diszpécser kiválasztása"
+  },
+  "actions": {
+    "retry": "Újra"
+  },
+  "available": {
+    "eyebrow": "KÖZÖS SOR",
+    "heading": "Elérhető munkák",
+    "loading": "Sor betöltése…",
+    "emptyTitle": "A sor üres",
+    "emptyDescription": "Jelenleg nincs elérhető munka."
+  },
+  "claimed": {
+    "eyebrow": "SAJÁT MUNKÁK",
+    "heading": "Lefoglalt munkáim",
+    "loading": "Lefoglalt munkák betöltése…",
+    "owner": "Felelős: {{name}}",
+    "emptyTitle": "Még nincs lefoglalt munkád",
+    "emptyDescription": "A lefoglalt munkák itt jelennek meg."
+  },
+  "job": {
+    "available": "Elérhető",
+    "claimed": "Lefoglalva"
+  },
+  "claim": {
+    "action": "Lefoglalás",
+    "pending": "Folyamatban…",
+    "retry": "Foglalás újrapróbálása",
+    "retryIdentity": "Az újrapróbálás a(z) {{dispatcher}} ({{dispatcherId}}) diszpécserrel történik a(z) {{jobId}} munkán.",
+    "success": "Lefoglaltad: {{jobId}}.",
+    "alreadyOwned": "Ezt a munkát már {{owner}} kapta meg. Az ismételt kérés biztonságos.",
+    "you": "te"
+  },
+  "errors": {
+    "generic": "Hiba történt. Próbáld újra.",
+    "connection": "Megszakadt a kapcsolat, ezért nem tudni, hogy a foglalás sikerült-e. Frissítsd a sort, vagy próbáld újra.",
+    "conflict": "Ezt a munkát már egy másik diszpécser foglalta le. Frissítsd a sort a legújabb állapotért.",
+    "jobNotFound": "Ez a munka már nem létezik. Frissítsd a sort.",
+    "dispatcherNotFound": "Ez a diszpécser már nem létezik. Válassz másikat.",
+    "requestFailed": "A kérés sikertelen ({{status}}). Próbáld újra.",
+    "translations": "A fordítások betöltése nem sikerült. Frissítsd az oldalt."
+  }
+}

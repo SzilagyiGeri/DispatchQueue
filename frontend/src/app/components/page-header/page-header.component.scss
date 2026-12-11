@@ -1,0 +1,59 @@
+@use '../../../styles/variables' as v;
+
+:host {
+  display: block;
+}
+
+.topbar {
+  display: flex;
+  height: v.$topbar-height;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: v.$border-width solid v.$color-border;
+
+  .brand,
+  .topbar-actions {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .brand {
+    gap: v.$space-5;
+    color: v.$color-ink;
+    font-size: v.$font-size-brand;
+    font-weight: v.$font-weight-bold;
+    letter-spacing: v.$letter-spacing-tight;
+    text-decoration: none;
+  }
+
+  .brand-mark {
+    display: grid;
+    width: v.$size-brand-mark;
+    height: v.$size-brand-mark;
+    place-items: center;
+    border-radius: v.$radius-brand-mark;
+    background: v.$color-brand-mark;
+    color: v.$color-brand-mark-text;
+    font-size: v.$font-size-label;
+    letter-spacing: v.$letter-spacing-none;
+  }
+
+  .topbar-actions {
+    gap: v.$space-7;
+  }
+
+  .language-select select {
+    padding: v.$space-5 v.$space-7;
+    border: v.$border-width solid v.$color-border-strong;
+    border-radius: v.$radius-medium;
+    background: v.$color-surface;
+    color: v.$color-text;
+    font-size: v.$font-size-body;
+  }
+}
+
+@media (max-width: v.$breakpoint-mobile) {
+  .topbar {
+    height: v.$topbar-height-small;
+  }
+}

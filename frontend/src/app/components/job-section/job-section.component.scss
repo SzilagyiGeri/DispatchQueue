@@ -1,0 +1,159 @@
+@use '../../../styles/variables' as v;
+
+:host {
+  display: block;
+  min-width: v.$size-zero;
+}
+
+.queue-section {
+  .section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: v.$size-zero v.$space-1 v.$space-6;
+
+    .eyebrow {
+      margin-bottom: v.$space-3;
+    }
+
+    h2 {
+      margin-bottom: v.$size-zero;
+      font-size: v.$font-size-section;
+      letter-spacing: v.$letter-spacing-tight;
+    }
+  }
+
+  .count {
+    display: grid;
+    min-width: v.$size-count;
+    height: v.$size-count;
+    padding: v.$size-zero v.$space-4;
+    place-items: center;
+    border-radius: v.$radius-round;
+    background: v.$color-count-background;
+    color: v.$color-muted-strong;
+    font-size: v.$font-size-label;
+    font-weight: v.$font-weight-bold;
+  }
+
+  .job-list {
+    display: grid;
+    gap: v.$space-6;
+  }
+
+  .job-card {
+    display: flex;
+    min-height: v.$size-card-min-height;
+    align-items: center;
+    justify-content: space-between;
+    gap: v.$space-12;
+    padding: v.$space-12;
+    border: v.$border-width solid v.$color-border;
+    border-radius: v.$radius-card;
+    background: v.$color-surface;
+    box-shadow: v.$shadow-card;
+
+    .job-copy {
+      min-width: v.$size-zero;
+    }
+
+    .job-id {
+      display: block;
+      margin-bottom: v.$space-2;
+      color: v.$color-muted-light;
+      font-size: v.$font-size-small;
+      font-weight: v.$font-weight-bold;
+      letter-spacing: v.$letter-spacing-id;
+    }
+
+    h3 {
+      margin-bottom: v.$space-5;
+      color: v.$color-ink-strong;
+      font-size: v.$font-size-card;
+      font-weight: v.$font-weight-medium;
+      line-height: v.$line-height-card;
+    }
+
+    .status {
+      display: inline-flex;
+      width: fit-content;
+      align-items: center;
+      gap: v.$space-3;
+      padding: v.$space-2 v.$space-4;
+      border-radius: v.$radius-round;
+      font-size: v.$font-size-tiny;
+      font-weight: v.$font-weight-bold;
+
+      &::before {
+        width: v.$size-status-dot;
+        height: v.$size-status-dot;
+        border-radius: v.$radius-round;
+        background: currentColor;
+        content: "";
+      }
+
+      &.status-available {
+        background: v.$color-available-background;
+        color: v.$color-available-text;
+      }
+
+      &.status-claimed {
+        background: v.$color-claimed-background;
+        color: v.$color-claimed-text;
+      }
+    }
+
+    .owner-label {
+      color: v.$color-muted-light;
+      font-size: v.$font-size-small;
+    }
+  }
+
+  .empty-state {
+    display: grid;
+    min-height: v.$size-empty-min-height;
+    align-content: center;
+    justify-items: center;
+    gap: v.$space-4;
+    padding: v.$space-13;
+    border: v.$border-width dashed v.$color-border-strong;
+    border-radius: v.$radius-card;
+    color: v.$color-empty-copy;
+    font-size: v.$font-size-label;
+    text-align: center;
+
+    strong {
+      color: v.$color-empty-title;
+      font-size: v.$font-size-body;
+    }
+  }
+
+  .empty-icon {
+    display: grid;
+    width: v.$size-icon;
+    height: v.$size-icon;
+    margin-bottom: v.$space-1;
+    place-items: center;
+    border-radius: v.$radius-round;
+    background: v.$color-empty-icon-background;
+    color: v.$color-empty-icon-text;
+    font-size: v.$font-size-section;
+  }
+}
+
+@media (max-width: v.$breakpoint-mobile) {
+  .queue-section {
+    .job-card {
+      align-items: flex-start;
+      flex-direction: column;
+
+      .button {
+        width: v.$size-full;
+      }
+
+      &.claimed-card {
+        flex-direction: row;
+      }
+    }
+  }
+}

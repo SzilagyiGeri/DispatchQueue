@@ -1,0 +1,60 @@
+<section class="queue-section" [attr.aria-labelledby]="sectionId">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">{{ eyebrowKey | translate }}</p>
+      <h2 [id]="sectionId">{{ headingKey | translate }}</h2>
+    </div>
+    <span class="count">{{ jobs.length }}</span>
+  </div>
+
+  @if (loading && jobs.length === 0) {
+    <div class="empty-state">
+      <span class="spinner" aria-hidden="true"></span>
+      {{ loadingKey | translate }}
+    </div>
+  } @else if (unavailable && jobs.length === 0) {
+    <div class="empty-state">{{ 'queue.unavailable' | translate }}</div>
+  } @else {
+    <div class="job-list">
+      @for (job of jobs; track job.id) {
+        <article class="job-card" [class.claimed-card]="!isAvailable">
+          <div class="job-copy">
+            <span class="job-id">{{ job.id }}</span>
+            <h3>{{ job.title }}</h3>
+            @if (isAvailable) {
+              <span class="status status-available">{{ 'job.available' | translate }}</span>
+            } @else {
+              <span class="owner-label">
+                {{ 'claimed.owner' | translate: { name: job.ownerName ?? dispatcherName } }}
+              </span>
+            }
+          </div>
+          @if (isAvailable) {
+            <button
+              class="button button-primary"
+              type="button"
+              [disabled]="pendingJobIds.has(job.id) || dispatcherLoading || !dispatcherId"
+              [attr.aria-busy]="pendingJobIds.has(job.id)"
+              (click)="claim.emit(job)"
+            >
+              @if (pendingJobIds.has(job.id)) {
+                <span class="spinner spinner-light" aria-hidden="true"></span>
+                {{ 'claim.pending' | translate }}
+              } @else {
+                {{ 'claim.action' | translate }}
+              }
+            </button>
+          } @else {
+            <span class="status status-claimed">{{ 'job.claimed' | translate }}</span>
+          }
+        </article>
+      } @empty {
+        <div class="empty-state">
+          <span class="empty-icon" aria-hidden="true">{{ isAvailable ? '✓' : '↗' }}</span>
+          <strong>{{ emptyTitleKey | translate }}</strong>
+          <span>{{ emptyDescriptionKey | translate }}</span>
+        </div>
+      }
+    </div>
+  }
+</section>

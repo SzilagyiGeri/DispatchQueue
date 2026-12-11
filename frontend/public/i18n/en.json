@@ -1,0 +1,66 @@
+{
+  "app": {
+    "title": "Dispatch Queue",
+    "shortName": "DQ",
+    "homeLabel": "Dispatch Queue home",
+    "eyebrow": "OPERATIONS",
+    "heading": "Dispatch queue",
+    "description": "Claim work from the shared queue and keep track of your assignments.",
+    "footer": "Demo dispatcher selection applies to this tab only."
+  },
+  "language": {
+    "label": "Choose language",
+    "english": "English",
+    "hungarian": "Hungarian"
+  },
+  "queue": {
+    "refresh": "Refresh queue",
+    "refreshing": "Refreshing",
+    "unavailable": "Could not load these jobs."
+  },
+  "dispatcher": {
+    "eyebrow": "DEMO IDENTITY",
+    "heading": "Current dispatcher",
+    "selectLabel": "Choose current dispatcher"
+  },
+  "actions": {
+    "retry": "Retry"
+  },
+  "available": {
+    "eyebrow": "SHARED QUEUE",
+    "heading": "Available jobs",
+    "loading": "Loading queue…",
+    "emptyTitle": "Queue is clear",
+    "emptyDescription": "There are no available jobs right now."
+  },
+  "claimed": {
+    "eyebrow": "YOUR WORK",
+    "heading": "My claimed jobs",
+    "loading": "Loading assignments…",
+    "owner": "Owned by {{name}}",
+    "emptyTitle": "No claimed jobs yet",
+    "emptyDescription": "Jobs you claim will appear here."
+  },
+  "job": {
+    "available": "Available",
+    "claimed": "Claimed"
+  },
+  "claim": {
+    "action": "Claim",
+    "pending": "Claiming…",
+    "retry": "Retry claim",
+    "retryIdentity": "Retry will use {{dispatcher}} ({{dispatcherId}}) for job {{jobId}}.",
+    "success": "You claimed {{jobId}}.",
+    "alreadyOwned": "This job was already assigned to {{owner}}. Your retry is safe.",
+    "you": "you"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "connection": "The connection was interrupted, so the claim outcome is unclear. Refresh the queue or retry the claim.",
+    "conflict": "This job has already been claimed by another dispatcher. Refresh the queue to see the latest owner.",
+    "jobNotFound": "This job no longer exists. Refresh the queue.",
+    "dispatcherNotFound": "This dispatcher no longer exists. Select a different dispatcher.",
+    "requestFailed": "Request failed ({{status}}). Please try again.",
+    "translations": "Could not load translations. Please refresh the page."
+  }
+}

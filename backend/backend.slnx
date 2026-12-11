@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DispatchQueue/DispatchQueue.csproj" />
+  <Project Path="DispatchQueue.Tests/DispatchQueue.Tests.csproj" />
+</Solution>

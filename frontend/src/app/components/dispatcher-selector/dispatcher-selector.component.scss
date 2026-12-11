@@ -1,0 +1,50 @@
+@use '../../../styles/variables' as v;
+
+:host {
+  display: block;
+}
+
+.identity-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: v.$space-13;
+  margin-bottom: v.$space-15;
+  padding: v.$space-13 v.$space-14;
+  border: v.$border-width solid v.$color-border;
+  border-radius: v.$radius-panel;
+  background: v.$color-surface;
+  box-shadow: v.$shadow-card;
+
+  .eyebrow {
+    margin-bottom: v.$space-2;
+  }
+
+  h2 {
+    margin-bottom: v.$size-zero;
+    font-size: v.$font-size-section;
+    letter-spacing: v.$letter-spacing-tight;
+  }
+
+  .dispatcher-select select {
+    min-width: v.$size-select-min;
+    padding: v.$space-5 v.$space-16 v.$space-5 v.$space-7;
+    border: v.$border-width solid v.$color-border-strong;
+    border-radius: v.$radius-medium;
+    background: v.$color-surface;
+    color: v.$color-text;
+    font-size: v.$font-size-body;
+  }
+}
+
+@media (max-width: v.$breakpoint-mobile) {
+  .identity-panel {
+    align-items: flex-start;
+    flex-direction: column;
+
+    .dispatcher-select,
+    .dispatcher-select select {
+      width: v.$size-full;
+    }
+  }
+}

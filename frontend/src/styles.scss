@@ -1,0 +1,109 @@
+@use './styles/variables' as v;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+app-root {
+  display: block;
+}
+
+body {
+  margin: v.$size-zero;
+  background: v.$color-background;
+  color: v.$color-ink;
+  font-family: v.$font-family-ui;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: v.$size-zero;
+}
+
+.eyebrow {
+  margin: v.$size-zero v.$size-zero v.$space-4;
+  color: v.$color-muted-light;
+  font-size: v.$font-size-tiny;
+  font-weight: v.$font-weight-heavy;
+  letter-spacing: v.$letter-spacing-eyebrow;
+}
+
+.button {
+  display: inline-flex;
+  min-height: v.$size-button-min-height;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: v.$space-4;
+  padding: v.$size-zero v.$space-8;
+  border: v.$border-width solid v.$color-transparent;
+  border-radius: v.$radius-small;
+  cursor: pointer;
+  font-size: v.$font-size-label;
+  font-weight: v.$font-weight-medium;
+  transition: background v.$transition-fast ease, border-color v.$transition-fast ease;
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: v.$opacity-disabled;
+  }
+
+  &.button-primary {
+    background: v.$color-brand;
+    color: v.$color-white;
+
+    &:not(:disabled):hover {
+      background: v.$color-brand-hover;
+    }
+  }
+
+  &.button-quiet {
+    border-color: v.$color-neutral-border;
+    background: v.$color-surface;
+    color: v.$color-muted-strong;
+
+    &:not(:disabled):hover {
+      background: v.$color-neutral-hover;
+    }
+  }
+}
+
+.spinner {
+  width: v.$size-spinner;
+  height: v.$size-spinner;
+  border: v.$border-width-spinner solid v.$color-spinner-border;
+  border-top-color: v.$color-brand;
+  border-radius: v.$radius-round;
+  animation: spin v.$animation-spinner linear infinite;
+
+  &.spinner-light {
+    border-color: v.$color-spinner-light-border;
+    border-top-color: v.$color-white;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: v.$size-one;
+  height: v.$size-one;
+  overflow: hidden;
+  clip: v.$clip-hidden;
+  white-space: nowrap;
+  clip-path: v.$clip-path-hidden;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(v.$rotation-full);
+  }
+}
+

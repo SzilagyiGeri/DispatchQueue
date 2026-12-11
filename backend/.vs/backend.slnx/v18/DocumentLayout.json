@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Szilagyi Gergely\\Documents\\My Web Sites\\test\\DispatchQueue\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF63AA86-DB2F-F200-52E8-05C9E7C82057}|DispatchQueue.Tests\\DispatchQueue.Tests.csproj|c:\\users\\szilagyi gergely\\documents\\my web sites\\test\\dispatchqueue\\backend\\dispatchqueue.tests\\claimserviceintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF63AA86-DB2F-F200-52E8-05C9E7C82057}|DispatchQueue.Tests\\DispatchQueue.Tests.csproj|solutionrelative:dispatchqueue.tests\\claimserviceintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D88FB48-8760-080E-571D-544B118F11AB}|DispatchQueue\\DispatchQueue.csproj|c:\\users\\szilagyi gergely\\documents\\my web sites\\test\\dispatchqueue\\backend\\dispatchqueue\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D88FB48-8760-080E-571D-544B118F11AB}|DispatchQueue\\DispatchQueue.csproj|solutionrelative:dispatchqueue\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D88FB48-8760-080E-571D-544B118F11AB}|DispatchQueue\\DispatchQueue.csproj|c:\\users\\szilagyi gergely\\documents\\my web sites\\test\\dispatchqueue\\backend\\dispatchqueue\\data\\migrations\\20261211091751_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D88FB48-8760-080E-571D-544B118F11AB}|DispatchQueue\\DispatchQueue.csproj|solutionrelative:dispatchqueue\\data\\migrations\\20261211091751_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D88FB48-8760-080E-571D-544B118F11AB}|DispatchQueue\\DispatchQueue.csproj|c:\\users\\szilagyi gergely\\documents\\my web sites\\test\\dispatchqueue\\backend\\dispatchqueue\\models\\dispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D88FB48-8760-080E-571D-544B118F11AB}|DispatchQueue\\DispatchQueue.csproj|solutionrelative:dispatchqueue\\models\\dispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D88FB48-8760-080E-571D-544B118F11AB}|DispatchQueue\\DispatchQueue.csproj|c:\\users\\szilagyi gergely\\documents\\my web sites\\test\\dispatchqueue\\backend\\dispatchqueue\\models\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D88FB48-8760-080E-571D-544B118F11AB}|DispatchQueue\\DispatchQueue.csproj|solutionrelative:dispatchqueue\\models\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D88FB48-8760-080E-571D-544B118F11AB}|DispatchQueue\\DispatchQueue.csproj|c:\\users\\szilagyi gergely\\documents\\my web sites\\test\\dispatchqueue\\backend\\dispatchqueue\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D88FB48-8760-080E-571D-544B118F11AB}|DispatchQueue\\DispatchQueue.csproj|solutionrelative:dispatchqueue\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D88FB48-8760-080E-571D-544B118F11AB}|DispatchQueue\\DispatchQueue.csproj|c:\\users\\szilagyi gergely\\documents\\my web sites\\test\\dispatchqueue\\backend\\dispatchqueue\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6D88FB48-8760-080E-571D-544B118F11AB}|DispatchQueue\\DispatchQueue.csproj|solutionrelative:dispatchqueue\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D88FB48-8760-080E-571D-544B118F11AB}|DispatchQueue\\DispatchQueue.csproj|c:\\users\\szilagyi gergely\\documents\\my web sites\\test\\dispatchqueue\\backend\\dispatchqueue\\dispatchqueue.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6D88FB48-8760-080E-571D-544B118F11AB}|DispatchQueue\\DispatchQueue.csproj|solutionrelative:dispatchqueue\\dispatchqueue.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 255,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClaimServiceIntegrationTests.cs",
+              "DocumentMoniker": "C:\\Users\\Szilagyi Gergely\\Documents\\My Web Sites\\test\\DispatchQueue\\backend\\DispatchQueue.Tests\\ClaimServiceIntegrationTests.cs",
+              "RelativeDocumentMoniker": "DispatchQueue.Tests\\ClaimServiceIntegrationTests.cs",
+              "ToolTip": "C:\\Users\\Szilagyi Gergely\\Documents\\My Web Sites\\test\\DispatchQueue\\backend\\DispatchQueue.Tests\\ClaimServiceIntegrationTests.cs",
+              "RelativeToolTip": "DispatchQueue.Tests\\ClaimServiceIntegrationTests.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAowEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T10:19:45.445Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20261211091751_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Szilagyi Gergely\\Documents\\My Web Sites\\test\\DispatchQueue\\backend\\DispatchQueue\\Data\\Migrations\\20261211091751_InitialCreate.cs",
+              "RelativeDocumentMoniker": "DispatchQueue\\Data\\Migrations\\20261211091751_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Szilagyi Gergely\\Documents\\My Web Sites\\test\\DispatchQueue\\backend\\DispatchQueue\\Data\\Migrations\\20261211091751_InitialCreate.cs",
+              "RelativeToolTip": "DispatchQueue\\Data\\Migrations\\20261211091751_InitialCreate.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T09:27:48.802Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Szilagyi Gergely\\Documents\\My Web Sites\\test\\DispatchQueue\\backend\\DispatchQueue\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DispatchQueue\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Szilagyi Gergely\\Documents\\My Web Sites\\test\\DispatchQueue\\backend\\DispatchQueue\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "DispatchQueue\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T09:16:46.888Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dispatcher.cs",
+              "DocumentMoniker": "C:\\Users\\Szilagyi Gergely\\Documents\\My Web Sites\\test\\DispatchQueue\\backend\\DispatchQueue\\Models\\Dispatcher.cs",
+              "RelativeDocumentMoniker": "DispatchQueue\\Models\\Dispatcher.cs",
+              "ToolTip": "C:\\Users\\Szilagyi Gergely\\Documents\\My Web Sites\\test\\DispatchQueue\\backend\\DispatchQueue\\Models\\Dispatcher.cs",
+              "RelativeToolTip": "DispatchQueue\\Models\\Dispatcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T09:16:46.762Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Job.cs",
+              "DocumentMoniker": "C:\\Users\\Szilagyi Gergely\\Documents\\My Web Sites\\test\\DispatchQueue\\backend\\DispatchQueue\\Models\\Job.cs",
+              "RelativeDocumentMoniker": "DispatchQueue\\Models\\Job.cs",
+              "ToolTip": "C:\\Users\\Szilagyi Gergely\\Documents\\My Web Sites\\test\\DispatchQueue\\backend\\DispatchQueue\\Models\\Job.cs",
+              "RelativeToolTip": "DispatchQueue\\Models\\Job.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T09:16:46.632Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Szilagyi Gergely\\Documents\\My Web Sites\\test\\DispatchQueue\\backend\\DispatchQueue\\Program.cs",
+              "RelativeDocumentMoniker": "DispatchQueue\\Program.cs",
+              "ToolTip": "C:\\Users\\Szilagyi Gergely\\Documents\\My Web Sites\\test\\DispatchQueue\\backend\\DispatchQueue\\Program.cs",
+              "RelativeToolTip": "DispatchQueue\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAIBJwAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T09:16:45.756Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Szilagyi Gergely\\Documents\\My Web Sites\\test\\DispatchQueue\\backend\\DispatchQueue\\appsettings.json",
+              "RelativeDocumentMoniker": "DispatchQueue\\appsettings.json",
+              "ToolTip": "C:\\Users\\Szilagyi Gergely\\Documents\\My Web Sites\\test\\DispatchQueue\\backend\\DispatchQueue\\appsettings.json",
+              "RelativeToolTip": "DispatchQueue\\appsettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-11T09:16:34.111Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DispatchQueue",
+              "DocumentMoniker": "C:\\Users\\Szilagyi Gergely\\Documents\\My Web Sites\\test\\DispatchQueue\\backend\\DispatchQueue\\DispatchQueue.csproj",
+              "RelativeDocumentMoniker": "DispatchQueue\\DispatchQueue.csproj",
+              "ToolTip": "C:\\Users\\Szilagyi Gergely\\Documents\\My Web Sites\\test\\DispatchQueue\\backend\\DispatchQueue\\DispatchQueue.csproj",
+              "RelativeToolTip": "DispatchQueue\\DispatchQueue.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-11T09:16:33.536Z",
+              "OwnerCaption": "DispatchQueue"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 145,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

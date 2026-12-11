@@ -1,0 +1,82 @@
+<main class="page">
+  <app-page-header
+    [language]="language()"
+    [loading]="loadingJobs()"
+    (languageChange)="onLanguageChange($event)"
+    (refresh)="refreshQueue()"
+  />
+
+  <section class="intro">
+    <p class="eyebrow">{{ 'app.eyebrow' | translate }}</p>
+    <h1>{{ 'app.heading' | translate }}</h1>
+    <p class="subtitle">{{ 'app.description' | translate }}</p>
+  </section>
+
+  <app-dispatcher-selector
+    [dispatchers]="dispatchers()"
+    [selectedDispatcherId]="selectedDispatcherId()"
+    [disabled]="loadingDispatchers() || pendingJobIds().size > 0 || !!retryableClaim()"
+    (dispatcherChange)="onDispatcherChange($event)"
+  />
+
+  @if (dispatcherError(); as error) {
+    <div class="notice notice-error" role="alert">
+      <span>{{ error.key | translate: error.params }}</span>
+      <button class="text-button" type="button" (click)="loadDispatchers()">
+        {{ 'actions.retry' | translate }}
+      </button>
+    </div>
+  }
+
+  @if (claimMessage(); as message) {
+    <div class="notice notice-success" role="status">
+      {{ message.key | translate: message.params }}
+    </div>
+  }
+
+  @if (queueError(); as error) {
+    <div class="notice notice-error" role="alert">
+      <span>{{ error.key | translate: error.params }}</span>
+      <div class="notice-actions">
+        @if (retryableClaim(); as retry) {
+          <span>
+            {{ 'claim.retryIdentity' | translate: {
+              dispatcher: dispatchers().find((dispatcher) => dispatcher.id === retry.dispatcherId)?.name ?? retry.dispatcherId,
+              dispatcherId: retry.dispatcherId,
+              jobId: retry.jobId
+            } }}
+          </span>
+          <button class="text-button" type="button" (click)="retryClaim()">
+            {{ 'claim.retry' | translate }}
+          </button>
+        }
+        <button class="text-button" type="button" (click)="refreshQueue()">
+          {{ 'queue.refresh' | translate }}
+        </button>
+      </div>
+    </div>
+  }
+
+  <div class="queue-grid">
+    <app-job-section
+      kind="available"
+      [jobs]="availableJobs()"
+      [loading]="loadingJobs() || loadingDispatchers()"
+      [hasError]="!!queueError() || !!dispatcherError()"
+      [pendingJobIds]="pendingJobIds()"
+      [dispatcherLoading]="loadingDispatchers()"
+      [dispatcherId]="selectedDispatcherId()"
+      (claim)="claim($event)"
+    />
+    <app-job-section
+      kind="claimed"
+      [jobs]="claimedJobs()"
+      [loading]="loadingJobs() || loadingDispatchers()"
+      [hasError]="!!queueError() || !!dispatcherError()"
+      [dispatcherLoading]="loadingDispatchers()"
+      [dispatcherName]="dispatchers().find((dispatcher) => dispatcher.id === selectedDispatcherId())?.name ?? ''"
+    />
+  </div>
+
+  <footer class="footer">{{ 'app.footer' | translate }}</footer>
+</main>

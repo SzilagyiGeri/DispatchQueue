@@ -1,0 +1,28 @@
+﻿using DispatchQueue.Data;
+using Microsoft.EntityFrameworkCore;
+
+namespace DispatchQueue
+{
+    public class Program
+    {
+        public static async Task Main(string[] args)
+        {
+            var builder = Host.CreateApplicationBuilder(args);
+            var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
+                ?? throw new InvalidOperationException("The DefaultConnection connection string is not configured.");
+
+            builder.Services.AddDbContext<AppDbContext>(options =>
+                options.UseSqlite(connectionString));
+
+            var host = builder.Build();
+
+            await using (var scope = host.Services.CreateAsyncScope())
+            {
+                var dbContext = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+                await dbContext.Database.MigrateAsync();
+            }
+
+            await host.RunAsync();
+        }
+    }
+}

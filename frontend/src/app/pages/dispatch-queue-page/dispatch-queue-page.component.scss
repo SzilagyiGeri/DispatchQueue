@@ -1,0 +1,108 @@
+@use '../../../styles/variables' as v;
+
+:host {
+  display: block;
+  min-height: v.$size-viewport-height;
+}
+
+.page {
+  width: min(v.$size-page-max, calc(v.$size-full - v.$page-gutter));
+  margin: v.$size-zero auto;
+  padding-bottom: v.$space-21;
+
+  .intro {
+    padding: v.$space-20 v.$size-zero v.$space-17;
+
+    h1 {
+      margin-bottom: v.$space-2;
+      font-size: clamp(v.$font-size-title-min, v.$font-size-title-fluid, v.$font-size-title-max);
+      letter-spacing: v.$letter-spacing-title;
+    }
+
+    .subtitle {
+      margin-bottom: v.$size-zero;
+      color: v.$color-muted;
+      font-size: v.$font-size-body;
+    }
+  }
+
+  .queue-grid {
+    display: grid;
+    grid-template-columns: v.$grid-columns-two;
+    gap: v.$space-14;
+  }
+
+  .notice {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: v.$space-13;
+    margin-bottom: v.$space-13;
+    padding: v.$space-8 v.$space-10;
+    border: v.$border-width solid;
+    border-radius: v.$radius-medium;
+    font-size: v.$font-size-body;
+    line-height: v.$line-height-card;
+
+    .notice-actions {
+      display: flex;
+      flex: 0 0 auto;
+      align-items: center;
+      gap: v.$space-7;
+    }
+
+    &.notice-error {
+      border-color: v.$color-danger-border;
+      background: v.$color-danger-background;
+      color: v.$color-danger-text;
+    }
+
+    &.notice-success {
+      border-color: v.$color-success-border;
+      background: v.$color-success-background;
+      color: v.$color-success-text;
+    }
+  }
+
+  .text-button {
+    padding: v.$size-zero;
+    border: v.$size-zero;
+    background: v.$color-transparent;
+    color: inherit;
+    cursor: pointer;
+    font-weight: v.$font-weight-bold;
+    text-decoration: underline;
+    text-underline-offset: v.$space-1;
+  }
+
+  .footer {
+    margin-top: v.$space-16;
+    color: v.$color-footer;
+    font-size: v.$font-size-small;
+    text-align: center;
+  }
+}
+
+@media (max-width: v.$breakpoint-tablet) {
+  .page {
+    width: min(v.$size-page-mobile-max, calc(v.$size-full - v.$page-gutter-mobile));
+
+    .intro {
+      padding-top: v.$space-18;
+    }
+
+    .queue-grid {
+      grid-template-columns: v.$grid-columns-one;
+      gap: v.$space-16;
+    }
+
+    .notice {
+      align-items: flex-start;
+      flex-direction: column;
+
+      .notice-actions {
+        align-self: flex-end;
+      }
+    }
+  }
+}
